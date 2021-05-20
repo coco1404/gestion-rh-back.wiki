@@ -13,5 +13,8 @@
 * ~~Type de contrat~~
 ***
 ## Connexion
-~~Connexion avec un mail et mot de passe~~
-~~SHA512~~
+* ~~Connexion avec un mail et mot de passe~~
+* ~~SHA512~~
+
+## A faire (peut être)
+* Ajout d'un domaine à un titre de poste
