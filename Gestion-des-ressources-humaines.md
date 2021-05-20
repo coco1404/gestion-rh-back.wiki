@@ -30,6 +30,7 @@
 * ~~Connexion avec un mail et mot de passe~~
 * ~~SHA512~~
 * ~~DTO login (mail et token)~~
+* ~~TOKEN~~
 ***
 ## A faire (peut être)
 * Ajout d'un domaine à un titre de poste
