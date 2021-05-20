@@ -27,9 +27,9 @@
 * ~~Type de contrat~~
 ***
 ## Connexion
-* ~~Connexion avec un mail et mot de passe~~
+* ~~Connexion (mot de passe et email)~~
 * ~~SHA512~~
-* ~~DTO login (mail et token)~~
+* ~~DTO login (email et token)~~
 * ~~TOKEN~~
 ***
 ## A faire (peut être)
