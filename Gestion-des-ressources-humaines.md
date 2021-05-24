@@ -34,3 +34,4 @@
 ***
 ## A faire (peut être)
 * Ajout d'un domaine à un titre de poste
+* Crypter le mot de passe (SHA51) lors de l'ajout d'un nouveau utilisateur
